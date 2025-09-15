@@ -21,3 +21,8 @@ function addBookToLibrary(title, author, pages, readStatus) {
     // add to library
     myLibrary.push(newBook);
 }
+
+addBookToLibrary('Harry Potter', 'J.K.K', 234, 'read');
+addBookToLibrary('Can\'t hurt me', 'Sean', 100, 'reading');
+addBookToLibrary('The Millionaire Mind', 'Eric', 150, 'reading');
+console.log(myLibrary);
