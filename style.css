@@ -9,6 +9,14 @@
 body {
     font-family: 'Inter', sans-serif;
     font-optical-sizing: auto;
-    font-weight: 1.6rem;
+    font-weight: normal;
+    font-size: 1.8rem;
     background-color: aliceblue;
+}
+
+header h1 {
+    font-family: 'Mozilla Headline', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-size: clamp(1.5rem, calc(5vw + 1rem, 5rem));
 }
