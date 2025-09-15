@@ -61,6 +61,34 @@ function createInfoContainer(texts) {
     return paraNodes;
 }
 // console.log(createInfoElements())
+function displayBooks(booksArray) {
+    for (let book of booksArray) {
+        console.log(book.title);
+        // create a new book node and other book elements
+        const newBook = document.createElement('div');
+        const newDelBtn = deleteBtn.cloneNode(true);
+        const bookInfo = document.createElement('div');
+        // textnodes and containers
+        const infos = createInfoTextNodes(book);
+        const paragraphs = createInfoContainer(infos);
+        const newReadBtn = readStatus.cloneNode(true);
+        console.log(paragraphs);
+        // add appropriate classes to created elements
+        newBook.classList.add('book');
+        bookInfo.classList.add('info');
+        newDelBtn.classList.add('del');
+        newReadBtn.classList.add('read-status');
+
+        // add elements to the DOM
+        bookInfo.append(...paragraphs);
+        newBook.append(newDelBtn, bookInfo, newReadBtn);
+        allBooks.appendChild(newBook);
+        console.log(newBook);
+        // console.log(titlePara, authorPara, pagesPara)
+    }
+}
+
+displayBooks(myLibrary)
 
 const sample = {
     title: "Harry Potter",
@@ -69,7 +97,7 @@ const sample = {
     status: 'Reading'
 }
 
-console.log(createInfoContainer(createInfoTextNodes(sample)));
+// console.log(createInfoContainer(createInfoTextNodes(sample)));
 // console.log(createInfoContainer(createInfoTextNodes(sample)));
 // displayBooks(myLibrary);
 // console.log(createInfoTextNodes(sample));
