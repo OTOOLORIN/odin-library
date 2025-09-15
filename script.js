@@ -1,7 +1,7 @@
 // initialize library
 const myLibrary = [];
 
-function Book(id=1, title, author, pages, readStatus) {
+function Book(id, title, author, pages, readStatus) {
     // do not run function if not called with 'new' keyword
     if (!new.target) {
         throw Error('You must use this function with the \'new\' keyword')
