@@ -42,4 +42,17 @@ function createInfoTextNodes() {
     return infoTexts;
 };
 
+function createInfoContainer() {
+    const paras = ['p', 'p', 'p'];
+    const paraNodes = [];
+    for (let p of paras) {
+        // for each book, create 3 paragraphs to host its info
+        console.log(p);
+        const para = document.createElement(p);
+        paraNodes.push(para);
+    }
+    return paraNodes;
+}
+
+console.log(createInfoContainer());
 console.log(createInfoTextNodes());
