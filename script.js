@@ -1,7 +1,7 @@
 // initialize library
 const myLibrary = [];
 
-function Book(id, title, author, pages, readStatus) {
+function Book(id=1, title, author, pages, readStatus) {
     // set unique id for each book
     id = crypto.randomUUID();
     this.id = id;
