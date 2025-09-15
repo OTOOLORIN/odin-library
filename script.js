@@ -30,13 +30,15 @@ addBookToLibrary('Can\'t hurt me', 'Sean', 100, 'reading');
 addBookToLibrary('The Millionaire Mind', 'Eric', 150, 'reading');
 console.log(myLibrary);
 
-function createInfoTextNodes() {
-    const info = ['title', 'author', 'page-count'];
+function createInfoTextNodes(book) {
+    const info = ['title', 'author', 'pages'];
     const infoTexts = [];
     for (let i of info) {
         // for each info, create a span element to contain it and add class for each
         const infoText = document.createElement('span');
         infoText.classList.add(i);
+        // populate each span with its corresponding info
+        infoText.textContent = book[i];
         infoTexts.push(infoText);
     }
     return infoTexts;
@@ -47,12 +49,11 @@ function createInfoContainer() {
     const paraNodes = [];
     for (let p of paras) {
         // for each book, create 3 paragraphs to host its info
-        console.log(p);
         const para = document.createElement(p);
         paraNodes.push(para);
     }
     return paraNodes;
 }
 
-console.log(createInfoContainer());
-console.log(createInfoTextNodes());
+// console.log(createInfoContainer());
+console.log(createInfoTextNodes(sample));
