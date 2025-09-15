@@ -46,14 +46,21 @@ function createInfoTextNodes(book) {
 
 function createInfoContainer(texts) {
     const paraNodes = [];
+    const infoLabels = ['Title: ', 'Author: ', 'Pages: '];
     for (let text of texts) {
         // for each book, create 3 paragraphs to host its info
         const para = document.createElement('p');
         para.appendChild(text);
         paraNodes.push(para);
+    };
+            // add the book info label for each paragraph
+    for (let i = 0; i < infoLabels.length; i++) {
+        const label = document.createTextNode(infoLabels[i]);
+        paraNodes[i].insertBefore(label, paraNodes[i].children[0]);
     }
     return paraNodes;
 }
+// console.log(createInfoElements())
 
 const sample = {
     title: "Harry Potter",
@@ -61,5 +68,8 @@ const sample = {
     pages: 320,
     status: 'Reading'
 }
-console.log(createInfoContainer(createInfoTextNodes(sample))[1]);
+
+console.log(createInfoContainer(createInfoTextNodes(sample)));
+// console.log(createInfoContainer(createInfoTextNodes(sample)));
+// displayBooks(myLibrary);
 // console.log(createInfoTextNodes(sample));
