@@ -19,7 +19,6 @@ function Book(id, title, author, pages, readStatus) {
     this.status = readStatus;
 }
 
-
 function addBookToLibrary(title, author, pages, readStatus) {
     const newBook = new Book(undefined, title, author, pages, readStatus);
     // add to library
@@ -30,3 +29,17 @@ addBookToLibrary('Harry Potter', 'J.K.K', 234, 'read');
 addBookToLibrary('Can\'t hurt me', 'Sean', 100, 'reading');
 addBookToLibrary('The Millionaire Mind', 'Eric', 150, 'reading');
 console.log(myLibrary);
+
+function createInfoTextNodes() {
+    const info = ['title', 'author', 'page-count'];
+    const infoTexts = [];
+    for (let i of info) {
+        // for each info, create a span element to contain it and add class for each
+        const infoText = document.createElement('span');
+        infoText.classList.add(i);
+        infoTexts.push(infoText);
+    }
+    return infoTexts;
+};
+
+console.log(createInfoTextNodes());
