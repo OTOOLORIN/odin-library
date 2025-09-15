@@ -44,16 +44,22 @@ function createInfoTextNodes(book) {
     return infoTexts;
 };
 
-function createInfoContainer() {
-    const paras = ['p', 'p', 'p'];
+function createInfoContainer(texts) {
     const paraNodes = [];
-    for (let p of paras) {
+    for (let text of texts) {
         // for each book, create 3 paragraphs to host its info
-        const para = document.createElement(p);
+        const para = document.createElement('p');
+        para.appendChild(text);
         paraNodes.push(para);
     }
     return paraNodes;
 }
 
-// console.log(createInfoContainer());
-console.log(createInfoTextNodes(sample));
+const sample = {
+    title: "Harry Potter",
+    author: 'J.K.K',
+    pages: 320,
+    status: 'Reading'
+}
+console.log(createInfoContainer(createInfoTextNodes(sample))[1]);
+// console.log(createInfoTextNodes(sample));
