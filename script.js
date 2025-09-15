@@ -31,14 +31,14 @@ addBookToLibrary('The Millionaire Mind', 'Eric', 150, 'reading');
 console.log(myLibrary);
 
 function createInfoTextNodes(book) {
-    const info = ['title', 'author', 'pages'];
     const infoTexts = [];
-    for (let i of info) {
+    for (let info in book) {
+        if (info === 'status' || info === 'id') continue;
         // for each info, create a span element to contain it and add class for each
         const infoText = document.createElement('span');
-        infoText.classList.add(i);
+        infoText.classList.add(info);
         // populate each span with its corresponding info
-        infoText.textContent = book[i];
+        infoText.textContent = book[info];
         infoTexts.push(infoText);
     }
     return infoTexts;
