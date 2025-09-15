@@ -5,14 +5,14 @@ const allBooks = document.querySelector('.all-books')
 // initialize library
 const myLibrary = [];
 
-function Book(id, title, author, pages, readStatus) {
+function Book(title, author, pages, readStatus) {
     // do not run function if not called with 'new' keyword
     if (!new.target) {
         throw Error('You must use this function with the \'new\' keyword')
     }
     // set unique id for each book
-    id = crypto.randomUUID();
-    this.id = id;
+    this.id = crypto.randomUUID();
+    
     this.title = title;
     this.author = author;
     this.pages = pages,
