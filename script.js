@@ -1,3 +1,7 @@
+// get references to DOM eleements
+const deleteBtn = document.querySelector('.del');
+const readStatus = document.querySelector('.read-status');
+const allBooks = document.querySelector('.all-books')
 // initialize library
 const myLibrary = [];
 
