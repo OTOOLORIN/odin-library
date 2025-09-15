@@ -12,7 +12,7 @@ function Book(title, author, pages, readStatus) {
     }
     // set unique id for each book
     this.id = crypto.randomUUID();
-    
+
     this.title = title;
     this.author = author;
     this.pages = pages,
@@ -20,7 +20,7 @@ function Book(title, author, pages, readStatus) {
 }
 
 function addBookToLibrary(title, author, pages, readStatus) {
-    const newBook = new Book(undefined, title, author, pages, readStatus);
+    const newBook = new Book(title, author, pages, readStatus);
     // add to library
     myLibrary.push(newBook);
 }
