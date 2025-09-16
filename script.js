@@ -32,9 +32,9 @@ function addBookToLibrary(title, author, pages, readStatus) {
     myLibrary.push(newBook);
 }
 
-addBookToLibrary('Harry Potter', 'J.K.K', 234, 'read');
-addBookToLibrary('Can\'t hurt me', 'Sean', 100, 'reading');
-addBookToLibrary('The Millionaire Mind', 'Eric', 150, 'reading');
+addBookToLibrary('Harry Potter', 'J.K.K', 234, 'Read');
+addBookToLibrary('Can\'t hurt me', 'Sean', 100, 'Reading');
+addBookToLibrary('The Millionaire Mind', 'Eric', 150, 'Reading');
 console.log(myLibrary);
 
 function createInfoTextNodes(book) {
