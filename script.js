@@ -82,6 +82,8 @@ function displayBooks(booksArray) {
         // add elements to the DOM
         bookInfo.append(...paragraphs);
         newBook.append(newDelBtn, bookInfo, newReadBtn);
+        // associate each book element with corresponding book object
+        newBook.dataset.id = book.id;
         allBooks.appendChild(newBook);
         console.log(newBook);
         // console.log(titlePara, authorPara, pagesPara)
