@@ -99,15 +99,20 @@ function displayBooks(booksArray) {
         // console.log(titlePara, authorPara, pagesPara)
     }
 }
+
+function cleanWord(word) {
+    // helper function to clean a word
+    const firstLetter = word[0].toUpperCase();
+        const otherLetters = word.slice(1).toLowerCase();
+        return firstLetter+otherLetters;
+}
 function formatText(text) {
     /* assuming each text is single-space delimited,
     capitalize each word */
     const words = text.split(' ');
     const formattedWords = words.map(word => {
-        if (words.length == 1) return word.toUpperCase()
-        const firstLetter = word[0].toUpperCase();
-        const otherLetters = word.slice(1).toLowerCase();
-        return firstLetter+otherLetters;
+        if (words.length == 1) return word.toUpperCase();
+        return cleanWord(word);
     })
     const cleanedText = formattedWords.join(' ');
     return cleanedText;
