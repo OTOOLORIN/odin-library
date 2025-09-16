@@ -113,6 +113,18 @@ function handleBookRemoval(targetDelBtn) {
         allBooks.removeChild(bookToRemove); // remove book from display
         removeBookFromLibrary(myLibrary, bookId); // remove from library
 }
+
+function handleStatusToggle(statusBtn) {
+    const bookId = statusBtn.parentElement.dataset.id;
+        const bookObj = myLibrary.find(book => book.id = bookId);
+        bookObj.toggleReadStatus() // change read atatus
+        statusBtn.textContent = bookObj.status // update the display
+        statusBtn.className = // these classes are used in css
+                (bookObj.status === 'Read') ? 'read':
+                (bookObj.status === 'Reading') ? 'reading':
+                'not-read';
+        console.log(bookObj);
+}
 displayBooks(myLibrary)
 
 const sample = new Book('Harry Potter', 'J.K.K', 320, 'Read');
@@ -123,16 +135,7 @@ allBooks.addEventListener('click', (e) => {
         handleBookRemoval(target);
     }
     if (target.id === 'read-status') {
-        const bookId = target.parentElement.dataset.id;
-        const bookObj = myLibrary.find(book => book.id = bookId);
-        bookObj.toggleReadStatus() // change read atatus
-        target.textContent = bookObj.status // update the display
-        target.className = // these classes are used in css
-                (bookObj.status === 'Read') ? 'read':
-                (bookObj.status === 'Reading') ? 'reading':
-                'not-read';
-        console.log(bookObj);
-
+        handleStatusToggle(target);
     }
 })
 
