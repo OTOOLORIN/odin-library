@@ -66,7 +66,8 @@ function displayBooks(booksArray) {
         console.log(book.title);
         // create a new book node and other book elements
         const newBook = document.createElement('div');
-        const newDelBtn = deleteBtn.cloneNode(true);
+        const newDelBtn = document.createElement('button');
+        newDelBtn.innerHTML = '&#x2718;';
         const bookInfo = document.createElement('div');
         // textnodes and containers
         const infos = createInfoTextNodes(book);
