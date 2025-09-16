@@ -90,6 +90,19 @@ function displayBooks(booksArray) {
     }
 }
 
+function removeBookFromLibrary(library, bookId) {
+    for (let book of library) {
+        if (bookId !== book.id) continue
+        library.splice(library.indexOf(book), 1);
+    }
+}
+
+function handleBookRemoval(targetDelBtn) {
+        const bookToRemove = targetDelBtn.parentElement; // book to remove
+        const bookId = bookToRemove.dataset.id;
+        allBooks.removeChild(bookToRemove); // remove book from display
+        removeBookFromLibrary(myLibrary, bookId); // remove from library
+}
 displayBooks(myLibrary)
 
 const sample = {
@@ -100,6 +113,10 @@ const sample = {
 }
 
 allBooks.addEventListener('click', (e) => {
+    const target = e.target;
+    if (target.id === 'del') {
+        handleBookRemoval(target);
+    }
 })
 
 // console.log(createInfoContainer(createInfoTextNodes(sample)));
