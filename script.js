@@ -105,12 +105,7 @@ function handleBookRemoval(targetDelBtn) {
 }
 displayBooks(myLibrary)
 
-const sample = {
-    title: "Harry Potter",
-    author: 'J.K.K',
-    pages: 320,
-    status: 'Reading'
-}
+const sample = new Book('Harry Potter', 'J.K.K', 320, 'Read');
 
 allBooks.addEventListener('click', (e) => {
     const target = e.target;
