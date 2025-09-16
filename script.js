@@ -122,6 +122,18 @@ allBooks.addEventListener('click', (e) => {
     if (target.id === 'del') {
         handleBookRemoval(target);
     }
+    if (target.id === 'read-status') {
+        const bookId = target.parentElement.dataset.id;
+        const bookObj = myLibrary.find(book => book.id = bookId);
+        bookObj.toggleReadStatus() // change read atatus
+        target.textContent = bookObj.status // update the display
+        target.className = // these classes are used in css
+                (bookObj.status === 'Read') ? 'read':
+                (bookObj.status === 'Reading') ? 'reading':
+                'not-read';
+        console.log(bookObj);
+
+    }
 })
 
 // console.log(createInfoContainer(createInfoTextNodes(sample)));
