@@ -17,6 +17,15 @@ function Book(title, author, pages, readStatus) {
     this.status = readStatus;
 }
 
+Book.prototype.toggleReadStatus = function() {
+    const initialStatus = this.status;
+    this.status =
+        initialStatus === 'Read' ? 'Reading':
+        initialStatus === 'Reading' ? 'Not Read':
+        'Read';
+    console.log(this.status);
+}
+
 function addBookToLibrary(title, author, pages, readStatus) {
     const newBook = new Book(title, author, pages, readStatus);
     // add to library
