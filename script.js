@@ -116,7 +116,7 @@ function handleBookRemoval(targetDelBtn) {
 
 function handleStatusToggle(statusBtn) {
     const bookId = statusBtn.parentElement.dataset.id;
-        const bookObj = myLibrary.find(book => book.id = bookId);
+        const bookObj = myLibrary.find(book => book.id === bookId);
         bookObj.toggleReadStatus() // change read atatus
         statusBtn.textContent = bookObj.status // update the display
         statusBtn.className = // these classes are used in css
