@@ -71,7 +71,8 @@ function displayBooks(booksArray) {
         // textnodes and containers
         const infos = createInfoTextNodes(book);
         const paragraphs = createInfoContainer(infos);
-        const newReadBtn = readStatus.cloneNode(true);
+        const newReadBtn = document.createElement('button');
+        newReadBtn.textContent = book.status;
         console.log(paragraphs);
         // add appropriate classes to created elements
         newBook.classList.add('book');
