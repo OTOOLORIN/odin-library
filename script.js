@@ -150,6 +150,10 @@ const sample = new Book('Harry Potter', 'J.K.K', 320, 'Read');
 allBooks.addEventListener('click', (e) => {
     const target = e.target;
     if (target.id === 'del') {
+        if (myLibrary.length === 1) {
+            alert('Library Cannot be empty');
+            return;
+        }
         handleBookRemoval(target);
     }
     if (target.id === 'read-status') {
