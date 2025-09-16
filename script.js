@@ -40,6 +40,7 @@ console.log(myLibrary);
 function createInfoTextNodes(book) {
     const infoTexts = [];
     for (let info in book) {
+        if (!book.hasOwnProperty(info)) continue // work on book info only
         if (info === 'status' || info === 'id') continue;
         // for each info, create a span element to contain it and add class for each
         const infoText = document.createElement('span');
