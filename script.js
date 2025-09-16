@@ -11,8 +11,8 @@ function Book(title, author, pages, readStatus) {
     // set unique id for each book
     this.id = crypto.randomUUID();
 
-    this.title = title;
-    this.author = author;
+    this.title = formatText(title);
+    this.author = formatText(author);
     this.pages = pages,
     this.status = readStatus;
 }
