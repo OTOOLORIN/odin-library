@@ -65,19 +65,19 @@ function displayBooks(booksArray) {
         // create a new book node and other book elements
         const newBook = document.createElement('div');
         const newDelBtn = document.createElement('button');
+        newDelBtn.id = 'del';
         newDelBtn.innerHTML = '&#x2718;';
         const bookInfo = document.createElement('div');
         // textnodes and containers
         const infos = createInfoTextNodes(book);
         const paragraphs = createInfoContainer(infos);
         const newReadBtn = document.createElement('button');
+        newReadBtn.id = 'read-status';
         newReadBtn.textContent = book.status;
         console.log(paragraphs);
         // add appropriate classes to created elements
         newBook.classList.add('book');
         bookInfo.classList.add('info');
-        newDelBtn.classList.add('del');
-        newReadBtn.classList.add('read-status');
 
         // add elements to the DOM
         bookInfo.append(...paragraphs);
@@ -98,6 +98,9 @@ const sample = {
     pages: 320,
     status: 'Reading'
 }
+
+allBooks.addEventListener('click', (e) => {
+})
 
 // console.log(createInfoContainer(createInfoTextNodes(sample)));
 // console.log(createInfoContainer(createInfoTextNodes(sample)));
