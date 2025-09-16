@@ -99,6 +99,19 @@ function displayBooks(booksArray) {
         // console.log(titlePara, authorPara, pagesPara)
     }
 }
+function formatText(text) {
+    /* assuming each text is single-space delimited,
+    capitalize each word */
+    const words = text.split(' ');
+    const formattedWords = words.map(word => {
+        if (words.length == 1) return word.toUpperCase()
+        const firstLetter = word[0].toUpperCase();
+        const otherLetters = word.slice(1).toLowerCase();
+        return firstLetter+otherLetters;
+    })
+    const cleanedText = formattedWords.join(' ');
+    return cleanedText;
+}
 
 function removeBookFromLibrary(library, bookId) {
     for (let book of library) {
