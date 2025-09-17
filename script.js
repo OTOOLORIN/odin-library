@@ -196,6 +196,8 @@ newBookForm.addEventListener('submit', (e) => {
         );
     myLibrary.push(newBookInstance); // add new book to library
     displayBooks(myLibrary); // display library on the page
+    // close dialog
+    formDialog.close();
 })
 
 
