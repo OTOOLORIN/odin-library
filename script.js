@@ -1,5 +1,6 @@
 // get references to DOM eleements
-const allBooks = document.querySelector('.all-books')
+const allBooks = document.querySelector('.all-books');
+const newBookForm = document.querySelector('.new-book');
 // initialize library
 const myLibrary = [];
 
