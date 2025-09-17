@@ -2,6 +2,7 @@
 const allBooks = document.querySelector('.all-books');
 const newBookForm = document.querySelector('.new-book');
 const showFormBtn = document.querySelector('.show-dialog');
+const formDialog = document.querySelector('#form-dialog');
 // initialize library
 const myLibrary = [];
 
@@ -128,6 +129,11 @@ function removeBookFromLibrary(library, bookId) {
     }
 }
 
+showFormBtn.addEventListener('click', () => {
+    formDialog.showModal();
+})
+
+
 function handleBookRemoval(targetDelBtn) {
         const bookToRemove = targetDelBtn.parentElement; // book to remove
         const bookId = bookToRemove.dataset.id;
@@ -191,6 +197,7 @@ newBookForm.addEventListener('submit', (e) => {
     myLibrary.push(newBookInstance); // add new book to library
     displayBooks(myLibrary); // display library on the page
 })
+
 
 // console.log(createInfoContainer(createInfoTextNodes(sample)));
 // console.log(createInfoContainer(createInfoTextNodes(sample)));
