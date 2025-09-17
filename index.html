@@ -11,9 +11,12 @@
     <header><h1>NERDY LIBRARY</h1></header>
     <main class="main">
         <div class="all-books"></div>
-        <div class="form-container">
-            <form action="" class="new-book">
+        <dialog id="form-dialog">
+            <div class="dialog-header">
                 <h2>New Book Info</h2>
+                <button data-close="close-dialog">&#x2718;</button>
+            </div>
+            <form action="" class="new-book">
                 <section class="data">
                 <div class="title">
                     <label for="title">Title</label>
@@ -38,7 +41,7 @@
                 </section>
                 <button class="submit" type="submit">Add Book</button>
             </form>
-        </div>
+        </dialog>
     </main>
 </body>
 <script src="./script.js"></script>
