@@ -115,7 +115,9 @@ function formatText(text) {
     capitalize each word */
     const words = text.split(' ');
     const formattedWords = words.map(word => {
-        if (words.length == 1) return word.toUpperCase();
+        if ((words.length == 1) && (word.includes('.'))) {
+            return word.toUpperCase();
+        }
         return cleanWord(word);
     })
     const cleanedText = formattedWords.join(' ');
