@@ -11,6 +11,34 @@
     <header><h1>NERDY LIBRARY</h1></header>
     <main class="main">
         <div class="all-books"></div>
+        <div class="form-container">
+            <form action="" class="new-book">
+                <h2>New Book Info</h2>
+                <section class="data">
+                <div class="title">
+                    <label for="title">Title</label>
+                    <input id="title" name="title" required type="text">
+                </div>
+                <div class="author">
+                    <label for="author">Author</label>
+                    <input id="author" name="author" required pattern="[^0-9]+" type="text">
+                </div>
+                <div class="pages">
+                    <label for="pages">Pages</label>
+                    <input id="pages" name="pages" required pattern="\d+" type="text">
+                </div>
+                <div class="book-status">
+                    <label for="status">Status</label>
+                    <select id="status">
+                        <option selected value="read">Read</option>
+                        <option value="reading">Reading</option>
+                        <option value="not-read">Not Read</option>
+                    </select>
+                </div>
+                </section>
+                <button class="submit" type="submit">Add Book</button>
+            </form>
+        </div>
     </main>
 </body>
 <script src="./script.js"></script>
