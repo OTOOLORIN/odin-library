@@ -173,6 +173,14 @@ newBookForm.addEventListener('submit', (e) => {
             newAddition[field.id] = field.value;
             field.value = ''; // clear display
         }
+        // for read status dropdown
+         if (field.tagName === 'SELECT') {
+            const fieldArr = Array.from(field);
+            // get the selected read status
+            const selectedStatus = fieldArr.find(option => option.selected)
+            newAddition['status'] = selectedStatus.textContent; // update new book
+            field[0].selected = true; // first option always selects by default
+        }
     }
 })
 
