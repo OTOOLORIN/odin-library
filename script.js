@@ -2,6 +2,7 @@
 const allBooks = document.querySelector('.all-books');
 const newBookForm = document.querySelector('.new-book');
 const showFormBtn = document.querySelector('.show-dialog');
+const closeFormBtn = document.querySelector('[data-close]');
 const formDialog = document.querySelector('#form-dialog');
 // initialize library
 const myLibrary = [];
@@ -135,6 +136,9 @@ showFormBtn.addEventListener('click', () => {
     formDialog.showModal();
 })
 
+closeFormBtn.addEventListener('click', () => {
+    formDialog.close();
+})
 
 function handleBookRemoval(targetDelBtn) {
         const bookToRemove = targetDelBtn.parentElement; // book to remove
