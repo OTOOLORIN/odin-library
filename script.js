@@ -71,6 +71,7 @@ function createInfoContainer(texts) {
 }
 // console.log(createInfoElements())
 function displayBooks(booksArray) {
+    allBooks.textContent = '';
     for (let book of booksArray) {
         console.log(book.title);
         // create a new book node and other book elements
