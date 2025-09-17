@@ -181,7 +181,12 @@ newBookForm.addEventListener('submit', (e) => {
             newAddition['status'] = selectedStatus.textContent; // update new book
             field[0].selected = true; // first option always selects by default
         }
-    }
+    };
+        const newBookInstance = new Book(
+        newAddition.title, newAddition.author,
+        newAddition.pages, newAddition.status
+        );
+    myLibrary.push(newBookInstance); // add new book to library
 })
 
 // console.log(createInfoContainer(createInfoTextNodes(sample)));
