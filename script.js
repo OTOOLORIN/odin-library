@@ -162,6 +162,20 @@ allBooks.addEventListener('click', (e) => {
     }
 })
 
+newBookForm.addEventListener('submit', (e) => {
+
+    e.preventDefault();
+    const newAddition = {}; // an empty object for a bew book
+    for (let field of e.target) {
+        if (field.type === 'submit') continue // ignore submit button
+        if (field.tagName === 'INPUT') {
+            // add each text info to 'newAddition'
+            newAddition[field.id] = field.value;
+            field.value = ''; // clear display
+        }
+    }
+})
+
 // console.log(createInfoContainer(createInfoTextNodes(sample)));
 // console.log(createInfoContainer(createInfoTextNodes(sample)));
 // displayBooks(myLibrary);
