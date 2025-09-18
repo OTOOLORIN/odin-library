@@ -36,9 +36,10 @@ function addBookToLibrary(title, author, pages, readStatus) {
     myLibrary.push(newBook);
 }
 
-addBookToLibrary('Harry Potter', 'J.K.K', 234, 'Read');
-addBookToLibrary('Can\'t hurt me', 'Sean', 100, 'Reading');
-addBookToLibrary('The Millionaire Mind', 'Eric', 150, 'Reading');
+addBookToLibrary('To Kill a Mockingbird', 'Harper Lee', 336, 'Read');
+addBookToLibrary('1984', 'George Orwell', 328, 'Reading');
+addBookToLibrary('The Alchemist', 'Paulo Coelho', 208, 'Reading');
+addBookToLibrary('The Catcher in the Rye', 'J.D. Salinger', 277, 'Not Read');
 console.log(myLibrary);
 
 function createInfoTextNodes(book) {
