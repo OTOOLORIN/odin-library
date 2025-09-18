@@ -57,6 +57,13 @@ header h1 {
     row-gap: min(20px, 5vw);
 }
 
+.book:hover {
+       box-shadow: 
+        0 0 10px #ccc,
+        0 0 10px #ccc,
+        0 0 10px #ccc;
+}
+
 .book .info {
     row-gap: min(40px, 5vw);
 }
