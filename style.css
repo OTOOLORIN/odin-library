@@ -132,7 +132,8 @@ form.new-book button[type='submit'] {
 
 #form-dialog button[data-close='close-dialog'] {
     align-self: flex-end;
-    position: fixed;
+    position: sticky;
+    top: 10px;
 }
 
 form.new-book label {
