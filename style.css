@@ -67,6 +67,13 @@ header h1 {
     align-self: flex-end;
 }
 
+.book #del {
+    border: none;
+    background-color: inherit;
+    color: crimson;
+    font-size: clamp(1rem, 5vw, 2rem);
+}
+
 .book #read-status {
     margin-top: auto;
 }
