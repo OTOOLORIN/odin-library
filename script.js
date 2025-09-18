@@ -159,9 +159,7 @@ function handleStatusToggle(statusBtn) {
         bookObj.toggleReadStatus() // change read atatus
         statusBtn.textContent = bookObj.status // update the display
         statusBtn.className = // these classes are used in css
-                (bookObj.status === 'Read') ? 'read':
-                (bookObj.status === 'Reading') ? 'reading':
-                'not-read';
+                assginStatusClass(bookObj.status);
         console.log(bookObj);
 }
 displayBooks(myLibrary)
