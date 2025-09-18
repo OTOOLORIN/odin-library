@@ -93,36 +93,70 @@ header h1 {
         color: darkcyan;
     }
 
-.dialog-control {
+.center {
     display: flex;
     justify-content: center;
 }
-.show-dialog {
+.show-dialog,
+form.new-book button[type='submit'] {
      font-size: 1.5rem;
      border-radius: 30px;
      padding: 0.5em 1em;
+     margin-bottom: min(40px, 5vw);
 } 
 
 #form-dialog {
-    max-width: 700px;
+    width: min(550px, 80%);
     margin: 0 auto;
     position: relative;
-    top: 20%;
-    padding: min(20px, 4vw) min(40px, 4vw);
+    top: 5%;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px #000;
+     border-radius: 15px;
 }
 
 #form-dialog h2 {
     font-family: 'Mozzilla Headline';
     font-weight: normal;
     text-transform: uppercase;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
 }
 
 #form-dialog .dialog-header {
     display: flex;
     flex-flow: column-reverse;
+    padding: min(20px, 4vw) min(50px, 4vw);
     row-gap: 20px;
 }
 
 #form-dialog button[data-close='close-dialog'] {
     align-self: flex-end;
+    position: fixed;
+}
+
+form.new-book label {
+    font-size: 2.1rem;
+}
+
+.new-book > .data {
+    display: flex;
+    flex-direction: column;
+    row-gap: min(50px, 5vw);
+    margin-bottom: min(50px, 5vw);
+}
+
+form.new-book {
+    padding: 0 15px;
+}
+form.new-book input,
+select {
+    display: block;
+    width: 100%;
+    padding: min(20px, 1vw) 0;
+    outline: 2px solid darkturquoise;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.8rem;
+    margin-top: 20px;
 }
