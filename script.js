@@ -27,7 +27,6 @@ Book.prototype.toggleReadStatus = function() {
         initialStatus === 'Read' ? 'Reading':
         initialStatus === 'Reading' ? 'Not Read':
         'Read';
-    console.log(this.status);
 }
 
 function addBookToLibrary(title, author, pages, readStatus) {
@@ -40,7 +39,6 @@ addBookToLibrary('To Kill a Mockingbird', 'Harper Lee', 336, 'Read');
 addBookToLibrary('1984', 'George Orwell', 328, 'Reading');
 addBookToLibrary('The Alchemist', 'Paulo Coelho', 208, 'Reading');
 addBookToLibrary('The Catcher in the Rye', 'J.D. Salinger', 277, 'Not Read');
-console.log(myLibrary);
 
 function createInfoTextNodes(book) {
     const infoTexts = [];
@@ -77,7 +75,6 @@ function createInfoContainer(texts) {
 function displayBooks(booksArray) {
     allBooks.textContent = '';
     for (let book of booksArray) {
-        console.log(book.title);
         // create a new book node and other book elements
         const newBook = document.createElement('div');
         const newDelBtn = document.createElement('button');
@@ -90,7 +87,6 @@ function displayBooks(booksArray) {
         const newReadBtn = document.createElement('button');
         newReadBtn.id = 'read-status';
         newReadBtn.textContent = book.status;
-        console.log(paragraphs);
         // add appropriate classes to created elements
         newBook.classList.add('book');
         bookInfo.classList.add('info');
@@ -102,7 +98,6 @@ function displayBooks(booksArray) {
         // associate each book element with corresponding book object
         newBook.dataset.id = book.id;
         allBooks.appendChild(newBook);
-        console.log(newBook);
         // console.log(titlePara, authorPara, pagesPara)
     }
 }
@@ -161,7 +156,6 @@ function handleStatusToggle(statusBtn) {
         statusBtn.textContent = bookObj.status // update the display
         statusBtn.className = // these classes are used in css
                 assginStatusClass(bookObj.status);
-        console.log(bookObj);
 }
 displayBooks(myLibrary)
 
@@ -210,9 +204,3 @@ newBookForm.addEventListener('submit', (e) => {
     // close dialog
     formDialog.close();
 })
-
-
-// console.log(createInfoContainer(createInfoTextNodes(sample)));
-// console.log(createInfoContainer(createInfoTextNodes(sample)));
-// displayBooks(myLibrary);
-// console.log(createInfoTextNodes(sample));
