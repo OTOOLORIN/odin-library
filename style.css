@@ -68,6 +68,14 @@ header h1 {
     row-gap: min(40px, 5vw);
 }
 
+.book .info > * {
+    font-weight: bold;
+}
+
+.book .info span {
+    font-weight: normal;
+}
+
 .book > button {
     align-self: flex-end;
 }
