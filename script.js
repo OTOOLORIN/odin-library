@@ -93,6 +93,7 @@ function displayBooks(booksArray) {
         // add appropriate classes to created elements
         newBook.classList.add('book');
         bookInfo.classList.add('info');
+        newReadBtn.classList.add(assginStatusClass(book.status));
 
         // add elements to the DOM
         bookInfo.append(...paragraphs);
@@ -147,6 +148,11 @@ function handleBookRemoval(targetDelBtn) {
         removeBookFromLibrary(myLibrary, bookId); // remove from library
 }
 
+function assginStatusClass(status) {
+    return status == 'Read' ? 'read' :
+           status == 'Not Read' ? 'not-read' :
+           'reading'
+}
 function handleStatusToggle(statusBtn) {
     const bookId = statusBtn.parentElement.dataset.id;
         const bookObj = myLibrary.find(book => book.id === bookId);
