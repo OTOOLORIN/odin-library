@@ -11,21 +11,24 @@ body {
     font-optical-sizing: auto;
     font-weight: normal;
     font-size: 1.8rem;
-    padding: 1.5em 2em;
     background-color: aliceblue;
 }
 
+header {
+    background-color: whitesmoke;
+    padding: min(20px, 2vw) 0;
+}
 header h1 {
+    text-align: center;
     font-family: 'Mozilla Headline', sans-serif;
     font-optical-sizing: auto;
-    font-weight: bold;
-    font-size: clamp(1.5rem, calc(5vw + 1rem, 5rem));
+    font-weight: normal;
+    font-size: clamp(1rem, calc(5vw + 1rem), 4.5rem);
 }
 
 .book,
 .book .info {
     display: flex;
-    max-width: 300px;
     flex-direction: column;
 }
 
