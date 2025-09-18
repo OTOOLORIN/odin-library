@@ -65,7 +65,8 @@ header h1 {
     align-self: flex-end;
 }
 
-.book #del {
+.book #del,
+#form-dialog button[data-close='close-dialog'] {
     border: none;
     background-color: inherit;
     color: crimson;
@@ -101,3 +102,27 @@ header h1 {
      border-radius: 30px;
      padding: 0.5em 1em;
 } 
+
+#form-dialog {
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative;
+    top: 20%;
+    padding: min(20px, 4vw) min(40px, 4vw);
+}
+
+#form-dialog h2 {
+    font-family: 'Mozzilla Headline';
+    font-weight: normal;
+    text-transform: uppercase;
+}
+
+#form-dialog .dialog-header {
+    display: flex;
+    flex-flow: column-reverse;
+    row-gap: 20px;
+}
+
+#form-dialog button[data-close='close-dialog'] {
+    align-self: flex-end;
+}
