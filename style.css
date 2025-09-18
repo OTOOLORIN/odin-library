@@ -66,3 +66,7 @@ header h1 {
 .book > button {
     align-self: flex-end;
 }
+
+.book #read-status {
+    margin-top: auto;
+}
