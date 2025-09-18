@@ -109,10 +109,16 @@ form.new-book button[type='submit'] {
     width: min(550px, 80%);
     margin: 0 auto;
     position: relative;
-    top: 5%;
+    top: 10px;
     border: 1px solid #ccc;
     box-shadow: 0 0 10px #000;
      border-radius: 15px;
+}
+
+@media screen and (min-height: 1000px) {
+    #form-dialog {
+        top: 30%;
+    }
 }
 
 #form-dialog h2 {
