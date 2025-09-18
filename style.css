@@ -54,11 +54,9 @@ header h1 {
      padding: 15px 20px;
      border-radius: 20px;
      background-color: whitesmoke;
+    row-gap: min(20px, 5vw);
 }
 
-.book {
-        row-gap: min(20px, 5vw);
-}
 .book .info {
     row-gap: min(40px, 5vw);
 }
