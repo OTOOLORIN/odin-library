@@ -7,26 +7,21 @@ const formDialog = document.querySelector('#form-dialog');
 // initialize library
 const myLibrary = [];
 
-function Book(title, author, pages, readStatus) {
-    // do not run function if not called with 'new' keyword
-    if (!new.target) {
-        throw Error('You must use this function with the \'new\' keyword')
+class Book {
+    constructor(title, author, pages, readStatus) {
+        this.id = crypto.randomUUID();
+        this.title = formatText(title);
+        this.author = formatText(author);
+        this.pages = pages;
+        this.status = readStatus;
     }
-    // set unique id for each book
-    this.id = crypto.randomUUID();
-
-    this.title = formatText(title);
-    this.author = formatText(author);
-    this.pages = pages,
-    this.status = readStatus;
-}
-
-Book.prototype.toggleReadStatus = function() {
-    const initialStatus = this.status;
+    toggleReadStatus() {
+        const initialStatus = this.status;
     this.status =
         initialStatus === 'Read' ? 'Reading':
         initialStatus === 'Reading' ? 'Not Read':
         'Read';
+    }
 }
 
 function addBookToLibrary(title, author, pages, readStatus) {
